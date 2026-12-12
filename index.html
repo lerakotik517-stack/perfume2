@@ -8,7 +8,8 @@
     </head>
 <body>
     <header>
-        <div class="logo">THE ART OF <span>PERFUME</span></div>
+        <div class="header-container">
+        <a class="logo">THE ART OF <span>PERFUME</span></a>
         <nav class="nav">
             <ul>
                 <li><a href="#">About</a></li>
@@ -17,9 +18,11 @@
                 <li><a href="#">Create</a></li>
             </ul>
         </nav>
+        </div>
     </header>
     <main>
-        <section class="container">
+
+        <section class="one">
             <div class="hero">
                 <img class="photo1" src="images/1.png" alt="Image">
                 <div class="hero-text">
@@ -65,7 +68,6 @@
                             <h4>1882 рік:</h4>
                             <p>Перші парфуми з новими штучними ароматами.</p>
                         </div>
-                    </div>
                     </div>
                 </div>
             </div>
@@ -113,7 +115,8 @@
             </div>
         </section>
 
-        <section class="behind">
+        <section class="bottle">
+            <div class="behind">
             <div class="text-behind">
                     <h2>BEHIND THE BOTTLE</h2>
                     <h3>Створення парфумів</h3>
@@ -152,19 +155,64 @@
                     </li>
                 </ul>
             </div>
+            </div>
         </section>
 
         <section class="form">
-            <div class="text-form">
-                    <h2>CREATE YOUR OWN PERFUME</h2>
-                    <div class="input">
-                        
+            <h2>CREATE YOUR OWN STYLE</h2>
+                <div class="form-container">
+                    <div class="types">
+                        <div>
+                            <img src="images/12.jpg">
+                            <h3>Fresh</h3>
+                            <p>Якщо ти цінуєш спокій, свободу, невимушеність, прості образи та відчуття свіжості.</p>
+                        </div>
+                        <div>
+                            <img src="images/13.jpg">
+                            <h3>Sweet</h3>
+                            <p>Якщо тобі подобаються яскраві деталі, солодкі смаки та легкість у всьому.</p>
+                        </div>
+                        <div>
+                            <img src="images/14.jpg">
+                            <h3>Deep</h3>
+                            <p>Якщо тобі близькі насичені емоції, темні кольори та незвичайні поєднання.</p>
+                        </div>
+                        <div>
+                            <img src="images/15.jpg">
+                            <h3>Classic</h3>
+                            <p>Якщо ти віддаєш перевагу впевненості, елегантності, стриманому стилю та позачасовій класиці.</p>
+                        </div>
+                    </div>
+                    <div class="form2">
+                        <button onclick="openModal()">Як знайти свій аромат?</button>
+                    </div>
+
+                    <div class="backdrop" id="modal">
+                        <div class="modal">
+                            <button class="modal-close" onclick="closeModal()">✕</button>
+                            <div class="modal-text">
+                                <h2>Як знайти свій аромат?</h2>
+                                <p>Щоб знайти свій ідеальний аромат, варто звернути увагу на власний стиль, характер та вподобання.</p><p>Подумайте, які запахи вам ближчі: свіжі цитрусові, ніжні квіткові, солодкі чи насичені деревні.</p><p>Також враховуйте свій спосіб життя та те, які емоції хочете передавати ароматом. Адже парфуми — це не просто запах, а частина вашої індивідуальності.</p>
+                                <h3>ідеальний аромат — це не той, який відповідає моді, а той, у якому ви почуваєтеся собою.</h3>
+                            </div>
+                        </div>
                     </div>
                 </div>
         </section>
     </main>
 
     <footer class="footer">
+        <div class="footer1">
+            <h2>THE ART OF PERFUME</h2>
+            <p>Мистецтво ароматів — більше, ніж просто запах.</p>
+        </div>
+        
+        <div class="footer2">
+            <h3>Every fragrance tells a story.</h3>
+            <p>Created with passion for perfumery.</p>
+        </div>
     </footer>
+
+    <script src="index.js"></script>
 </body>
 </html>
